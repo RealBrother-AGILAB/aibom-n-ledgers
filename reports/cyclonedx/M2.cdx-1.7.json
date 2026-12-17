@@ -1,0 +1,280 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:f07b7d0a-49b8-5dcc-bad7-85fc3cfe19f5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T18:43:41+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "aibom-n",
+          "version": "0.2.0.dev16"
+        }
+      ]
+    },
+    "component": {
+      "type": "machine-learning-model",
+      "bom-ref": "model",
+      "name": "Qwen/Qwen3-0.6B@c1899de289",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9df433be84cd373e6c0eab73e68f14fe6dddaf7a315facfb8cdfc8582b351589"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aibom-n:spec",
+          "value": "aibom-n/0.2-draft"
+        },
+        {
+          "name": "aibom-n:ledger_sha256",
+          "value": "63e176c6caeba63bd8c1b175ff6dba538d2a82d8d40b689b569c692f725053f8"
+        },
+        {
+          "name": "aibom-n:slots",
+          "value": "86810"
+        },
+        {
+          "name": "aibom-n:ledger_level",
+          "value": "slot"
+        },
+        {
+          "name": "aibom-n:revoked_slots",
+          "value": "0"
+        },
+        {
+          "name": "aibom-n:transplanted_slots",
+          "value": "0"
+        },
+        {
+          "name": "aibom-n:publisher_pubkey_ed25519",
+          "value": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd"
+        },
+        {
+          "name": "aibom-n:slots:total",
+          "value": "86810"
+        },
+        {
+          "name": "aibom-n:slots:head",
+          "value": "448"
+        },
+        {
+          "name": "aibom-n:slots:kv",
+          "value": "224"
+        },
+        {
+          "name": "aibom-n:slots:ffn",
+          "value": "86016"
+        },
+        {
+          "name": "aibom-n:slots:tensor",
+          "value": "115"
+        },
+        {
+          "name": "aibom-n:slots:component",
+          "value": "7"
+        },
+        {
+          "name": "aibom-n:sketch:alg",
+          "value": "rademacher-int8"
+        },
+        {
+          "name": "aibom-n:sketch:canonical_version",
+          "value": "1"
+        },
+        {
+          "name": "aibom-n:tie_word_embeddings",
+          "value": "true"
+        }
+      ],
+      "components": [
+        {
+          "type": "data",
+          "bom-ref": "component-chat_template",
+          "name": "chat_template",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b7cce652e7871a69c38142176fffe4d27d5915a541aa7c9e76bc27ada39e2afa"
+            }
+          ],
+          "properties": [
+            {
+              "name": "aibom-n:component_kind",
+              "value": "chat_template"
+            },
+            {
+              "name": "aibom-n:canonical_sha256",
+              "value": "abfea0bc20a1b9a481dcab49e7d4196e7337c3f4debb08d338d6d650b45d2047"
+            },
+            {
+              "name": "aibom-n:files",
+              "value": "tokenizer_config.json"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "component-config",
+          "name": "config",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd"
+            }
+          ],
+          "properties": [
+            {
+              "name": "aibom-n:component_kind",
+              "value": "config"
+            },
+            {
+              "name": "aibom-n:canonical_sha256",
+              "value": "221675b78e0876a796543a41335abf319f5f7b627e6cb40af55daaec474c85c4"
+            },
+            {
+              "name": "aibom-n:files",
+              "value": "config.json"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "component-generation_config",
+          "name": "generation_config",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+            }
+          ],
+          "properties": [
+            {
+              "name": "aibom-n:component_kind",
+              "value": "generation_config"
+            },
+            {
+              "name": "aibom-n:canonical_sha256",
+              "value": "e61a50825891656d19ea04b61b751f6ffdd1e2b4aeec16e8f571482999365111"
+            },
+            {
+              "name": "aibom-n:files",
+              "value": "generation_config.json"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "component-special_tokens",
+          "name": "special_tokens",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6423458b364250b0d1c6e0e326287ddbb0886f5301ac614c8ba021f093579571"
+            }
+          ],
+          "properties": [
+            {
+              "name": "aibom-n:component_kind",
+              "value": "special_tokens"
+            },
+            {
+              "name": "aibom-n:canonical_sha256",
+              "value": "6423458b364250b0d1c6e0e326287ddbb0886f5301ac614c8ba021f093579571"
+            },
+            {
+              "name": "aibom-n:files",
+              "value": "tokenizer.json,tokenizer_config.json"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "component-tokenizer_config",
+          "name": "tokenizer_config",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+            }
+          ],
+          "properties": [
+            {
+              "name": "aibom-n:component_kind",
+              "value": "tokenizer_config"
+            },
+            {
+              "name": "aibom-n:canonical_sha256",
+              "value": "3ea894f4bb2fb5c68b19e7aa28d8c26dbe603d8c3b07214ad440a6c5b63e1a3f"
+            },
+            {
+              "name": "aibom-n:files",
+              "value": "tokenizer_config.json"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "component-tokenizer_merges",
+          "name": "tokenizer_merges",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "24fa2ae2a398e50784a1fff678482094af4f63e6783d35686726abacda8dc371"
+            }
+          ],
+          "properties": [
+            {
+              "name": "aibom-n:component_kind",
+              "value": "tokenizer_merges"
+            },
+            {
+              "name": "aibom-n:canonical_sha256",
+              "value": "24fa2ae2a398e50784a1fff678482094af4f63e6783d35686726abacda8dc371"
+            },
+            {
+              "name": "aibom-n:files",
+              "value": "tokenizer.json"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "bom-ref": "component-tokenizer_vocab",
+          "name": "tokenizer_vocab",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "63f0750bbb0450872bc24822f4c68baa4e85cf4c4c122186f3b68befa1f1a611"
+            }
+          ],
+          "properties": [
+            {
+              "name": "aibom-n:component_kind",
+              "value": "tokenizer_vocab"
+            },
+            {
+              "name": "aibom-n:canonical_sha256",
+              "value": "63f0750bbb0450872bc24822f4c68baa4e85cf4c4c122186f3b68befa1f1a611"
+            },
+            {
+              "name": "aibom-n:files",
+              "value": "tokenizer.json"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

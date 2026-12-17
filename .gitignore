@@ -1,0 +1,6 @@
+# M4 ledger is a release asset (larger than GitHub's 100 MiB limit)
+ledgers/M4.aibom/ledger.parquet
+# keys and issuer-only material never go into this repository
+*.pem
+*.secret
+keyed_issuer_only/

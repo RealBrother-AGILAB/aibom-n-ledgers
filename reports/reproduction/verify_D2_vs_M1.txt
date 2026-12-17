@@ -1,0 +1,18 @@
+verdict   REQUANTIZED
+package   signature valid; files ok
+slots     251,330 compared, 56 bit-exact
+          251,311 matched, 19 uncertain, 0 mismatched (sketch cos min 0.7219, median 0.9919)
+          4 matched only in canonical form (scale folding, canonical cos min 0.6815, median 0.9915)
+flagged:
+  uncertain ffn/L4/B-/U5482          cos +0.722
+  uncertain ffn/L27/B-/U8698         cos +0.724
+  uncertain ffn/L3/B-/U5480          cos +0.737
+  uncertain ffn/L1/B-/U8710          cos +0.773
+  uncertain ffn/L1/B-/U7648          cos +0.816
+  uncertain ffn/L1/B-/U7400          cos +0.832
+  uncertain ffn/L1/B-/U7959          cos +0.854
+  uncertain ffn/L27/B-/U8741         cos +0.863
+  uncertain ffn/L1/B-/U6734          cos +0.873
+  uncertain ffn/L1/B-/U8496          cos +0.881
+  ... 9 more (use --json for the list)
+parts     changed: config

@@ -1,0 +1,155 @@
+{
+  "model": {
+    "name": "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int8@a4d4d71314",
+    "license": "apache-2.0",
+    "origin_hash": "83aa06511f7587107ea4eda98678dc21576dd404e5c19cf2549e1fa17068927f",
+    "architecture": "llama",
+    "config_architectures": [
+      "Qwen2ForCausalLM"
+    ],
+    "dtypes": [
+      "F16",
+      "GPTQ_INT8"
+    ],
+    "dtypes_core": [
+      "F16",
+      "GPTQ_INT8"
+    ],
+    "n_params": 1543714304,
+    "tie_word_embeddings": true
+  },
+  "profile": "generic",
+  "sketch": {
+    "alg": "rademacher-int8",
+    "seed": 2712686080,
+    "k": 32,
+    "scale": 32.0,
+    "canonical": {
+      "version": 1
+    }
+  },
+  "seal": null,
+  "origins": [
+    {
+      "ref": 0,
+      "name": "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int8@a4d4d71314",
+      "origin_hash": "83aa06511f7587107ea4eda98678dc21576dd404e5c19cf2549e1fa17068927f",
+      "license": "apache-2.0"
+    },
+    {
+      "ref": 1,
+      "name": "Qwen/Qwen2.5-1.5B-Instruct@989aa7980e",
+      "origin_hash": "429008178b989e2bce0d2b714e10022a027f3b0dec6d35c1fa4e6a9772d13a9b",
+      "license": "apache-2.0"
+    }
+  ],
+  "slots": {
+    "total": 251337,
+    "head": 336,
+    "kv": 56,
+    "ffn": 250880,
+    "tensor": 58,
+    "component": 7
+  },
+  "tensor_slots": {
+    "6917810498322825216": "model.layers.0.input_layernorm.weight",
+    "6917810498322825217": "model.layers.0.post_attention_layernorm.weight",
+    "6918091973299535872": "model.layers.1.input_layernorm.weight",
+    "6918091973299535873": "model.layers.1.post_attention_layernorm.weight",
+    "6918373448276246528": "model.layers.2.input_layernorm.weight",
+    "6918373448276246529": "model.layers.2.post_attention_layernorm.weight",
+    "6918654923252957184": "model.layers.3.input_layernorm.weight",
+    "6918654923252957185": "model.layers.3.post_attention_layernorm.weight",
+    "6918936398229667840": "model.layers.4.input_layernorm.weight",
+    "6918936398229667841": "model.layers.4.post_attention_layernorm.weight",
+    "6919217873206378496": "model.layers.5.input_layernorm.weight",
+    "6919217873206378497": "model.layers.5.post_attention_layernorm.weight",
+    "6919499348183089152": "model.layers.6.input_layernorm.weight",
+    "6919499348183089153": "model.layers.6.post_attention_layernorm.weight",
+    "6919780823159799808": "model.layers.7.input_layernorm.weight",
+    "6919780823159799809": "model.layers.7.post_attention_layernorm.weight",
+    "6920062298136510464": "model.layers.8.input_layernorm.weight",
+    "6920062298136510465": "model.layers.8.post_attention_layernorm.weight",
+    "6920343773113221120": "model.layers.9.input_layernorm.weight",
+    "6920343773113221121": "model.layers.9.post_attention_layernorm.weight",
+    "6920625248089931776": "model.layers.10.input_layernorm.weight",
+    "6920625248089931777": "model.layers.10.post_attention_layernorm.weight",
+    "6920906723066642432": "model.layers.11.input_layernorm.weight",
+    "6920906723066642433": "model.layers.11.post_attention_layernorm.weight",
+    "6921188198043353088": "model.layers.12.input_layernorm.weight",
+    "6921188198043353089": "model.layers.12.post_attention_layernorm.weight",
+    "6921469673020063744": "model.layers.13.input_layernorm.weight",
+    "6921469673020063745": "model.layers.13.post_attention_layernorm.weight",
+    "6921751147996774400": "model.layers.14.input_layernorm.weight",
+    "6921751147996774401": "model.layers.14.post_attention_layernorm.weight",
+    "6922032622973485056": "model.layers.15.input_layernorm.weight",
+    "6922032622973485057": "model.layers.15.post_attention_layernorm.weight",
+    "6922314097950195712": "model.layers.16.input_layernorm.weight",
+    "6922314097950195713": "model.layers.16.post_attention_layernorm.weight",
+    "6922595572926906368": "model.layers.17.input_layernorm.weight",
+    "6922595572926906369": "model.layers.17.post_attention_layernorm.weight",
+    "6922877047903617024": "model.layers.18.input_layernorm.weight",
+    "6922877047903617025": "model.layers.18.post_attention_layernorm.weight",
+    "6923158522880327680": "model.layers.19.input_layernorm.weight",
+    "6923158522880327681": "model.layers.19.post_attention_layernorm.weight",
+    "6923439997857038336": "model.layers.20.input_layernorm.weight",
+    "6923439997857038337": "model.layers.20.post_attention_layernorm.weight",
+    "6923721472833748992": "model.layers.21.input_layernorm.weight",
+    "6923721472833748993": "model.layers.21.post_attention_layernorm.weight",
+    "6924002947810459648": "model.layers.22.input_layernorm.weight",
+    "6924002947810459649": "model.layers.22.post_attention_layernorm.weight",
+    "6924284422787170304": "model.layers.23.input_layernorm.weight",
+    "6924284422787170305": "model.layers.23.post_attention_layernorm.weight",
+    "6924565897763880960": "model.layers.24.input_layernorm.weight",
+    "6924565897763880961": "model.layers.24.post_attention_layernorm.weight",
+    "6924847372740591616": "model.layers.25.input_layernorm.weight",
+    "6924847372740591617": "model.layers.25.post_attention_layernorm.weight",
+    "6925128847717302272": "model.layers.26.input_layernorm.weight",
+    "6925128847717302273": "model.layers.26.post_attention_layernorm.weight",
+    "6925410322694012928": "model.layers.27.input_layernorm.weight",
+    "6925410322694012929": "model.layers.27.post_attention_layernorm.weight",
+    "8070450527952961536": "model.embed_tokens.weight",
+    "8070450527952961537": "model.norm.weight"
+  },
+  "derived_from": {
+    "master_ref": 1,
+    "master_origin_hash": "429008178b989e2bce0d2b714e10022a027f3b0dec6d35c1fa4e6a9772d13a9b",
+    "master_publisher_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+    "master_package_signature_valid": true,
+    "verdict_against_master": "requantized",
+    "match_share_core": 1.0,
+    "mismatched_slots": 0,
+    "low_energy_slots": 0
+  },
+  "components": {
+    "spec": "aibom-n components 0.2",
+    "file": "components.json",
+    "count": 7,
+    "kinds": [
+      "chat_template",
+      "config",
+      "generation_config",
+      "special_tokens",
+      "tokenizer_config",
+      "tokenizer_merges",
+      "tokenizer_vocab"
+    ],
+    "present": {
+      "remote_code": [],
+      "pickle": [],
+      "executable": [],
+      "auto_map": false
+    }
+  },
+  "spec": "aibom-n/0.2-draft",
+  "tool": "aibom-n 0.2.0.dev14",
+  "files": {
+    "components.json": "cf68dd6f04c5fe38576cb7594c2ccddf426f59b85cf7d345fcbe31feacde6cc2",
+    "ledger.parquet": "a37c8800b7e7bfd709c5dda1e612b6ba21273c890e8f4fb6a0cdf1e1fd94fb50"
+  },
+  "publisher_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "signature": {
+    "alg": "Ed25519",
+    "value": "6502027d957a2e616be74df502b0893cb61233fd525669f3a2a97fe5b2e1b5f72fe19c115f6513d82366927fb72ec6ad64d9e2f14bd869edd2217d2028eba502"
+  }
+}

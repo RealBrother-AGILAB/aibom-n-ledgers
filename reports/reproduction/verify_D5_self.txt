@@ -1,0 +1,5 @@
+verdict   EXACT
+package   signature valid; files ok
+slots     86,803 compared, 86,803 bit-exact
+          86,803 matched, 0 uncertain, 0 mismatched (sketch cos min 1.0, median 1.0)
+parts     same (7 components)

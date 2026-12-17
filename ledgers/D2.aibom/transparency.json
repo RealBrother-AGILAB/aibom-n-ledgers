@@ -1,0 +1,24 @@
+{
+ "format": "aibom-n transparency 1",
+ "leaf": {
+  "manifest_sha256": "b3a79a1788a3fad4208007ecf2fe511fa0b75d4766e2b5de2663d39ef35b366c",
+  "issuer_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "origin_hash": "42e3e270468845bdc4d36445684c84c5156d3775b6eb5531cefc151590bb638f",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4@4f5a0e3100",
+  "time": "2026-12-16T14:30:11+00:00"
+ },
+ "index": 15,
+ "audit_path": [
+  "3b2bac411a5c4e8376ee51e179f3bd453fbfcf07aaa8996a8ab3f2040872e269",
+  "142f5b31521cac420c3cb1099f27d57ed9cad556dc999002c5017233a880a43c",
+  "5caa0799f8db3a3675ae5084345e0d9594e0d933b612a27a175cda62470cf707",
+  "55c7280e0fa53a048eb7869e685d7b909d2c809bb6a3ab536a5235a2a63fc808"
+ ],
+ "sth": {
+  "size": 16,
+  "root": "0799c0936b143aeedd7abc96c7c764a7bf3c37a82e55abd8d4c955f302b2534e",
+  "time": "2026-12-16T14:30:11+00:00",
+  "log_pubkey": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99",
+  "signature": "a2293af9a3843b977eba7bcd1279ad8d0de95f44baecee8d9c4e7ef491df356c246a5621076ee859281c31538dcf756641b7196af43d66d88984829349cb5e0c"
+ }
+}

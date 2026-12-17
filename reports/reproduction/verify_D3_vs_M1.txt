@@ -1,0 +1,5 @@
+verdict   REQUANTIZED
+package   signature valid; files ok
+slots     251,330 compared, 56 bit-exact
+          251,330 matched, 0 uncertain, 0 mismatched (sketch cos min 0.9924, median 0.9999)
+parts     changed: config

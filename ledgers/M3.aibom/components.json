@@ -1,0 +1,203 @@
+{
+ "components": {
+  "config": {
+   "files": [
+    "config.json"
+   ],
+   "hash": "c3a19cbdef24cfcb7f415049aa4a243f1d2b98c5193500d0f1487c8634f48499",
+   "key": "config",
+   "kind": "config",
+   "sha256_raw": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+   "summary": {
+    "architectures": [
+     "LlamaForCausalLM"
+    ],
+    "auto_map": null,
+    "quantization_config": false
+   }
+  },
+  "generation_config": {
+   "files": [
+    "generation_config.json"
+   ],
+   "hash": "d5b86a979549fbbfa7008f103b7117dc59164f7db37d307f3e59ec3241373366",
+   "key": "generation_config",
+   "kind": "generation_config",
+   "sha256_raw": "2056c988e990b0d13670f63f2f3b87b3b6d07edaf7a3416998ba27dab2d8a059",
+   "summary": {
+    "bos_token_id": 0,
+    "eos_token_id": 0
+   }
+  },
+  "special_tokens": {
+   "files": [
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "special_tokens_map.json"
+   ],
+   "hash": "5375c289114c7fdea412ef0c7f436bd561ed90fec1b3875b125b0d91f571d8fd",
+   "key": "special_tokens",
+   "kind": "special_tokens",
+   "sha256_raw": null,
+   "summary": {
+    "added": 17,
+    "parts": {
+     "added_tokens": "77ee0233a70fcafac127a7e4be5a3c0466131d667250116d738cf1081e021ee9",
+     "added_tokens_decoder": "470f76614812ead6a77d17efb3d447ac86215f1fb508586d7801fc0bcce1feb5",
+     "roles_special_tokens_map": "cdb63da17f606fc5bc558c8c72777f06a9c0173e4f98cc3c06a2289a8bef9e41",
+     "roles_tokenizer_config": "cdb63da17f606fc5bc558c8c72777f06a9c0173e4f98cc3c06a2289a8bef9e41"
+    },
+    "roles": {
+     "additional_special_tokens": [
+      "<|endoftext|>",
+      "<|im_start|>",
+      "<|im_end|>",
+      "<repo_name>",
+      "<reponame>",
+      "<file_sep>",
+      "<filename>",
+      "<gh_stars>",
+      "<issue_start>",
+      "<issue_comment>",
+      "<issue_closed>",
+      "<jupyter_start>",
+      "<jupyter_text>",
+      "<jupyter_code>",
+      "<jupyter_output>",
+      "<jupyter_script>",
+      "<empty_output>"
+     ],
+     "bos_token": "<|endoftext|>",
+     "eos_token": "<|endoftext|>",
+     "unk_token": "<|endoftext|>"
+    },
+    "semantics": {
+     "add_bos": null,
+     "added": {
+      "0": [
+       "<|endoftext|>",
+       true
+      ],
+      "1": [
+       "<|im_start|>",
+       true
+      ],
+      "10": [
+       "<issue_closed>",
+       true
+      ],
+      "11": [
+       "<jupyter_start>",
+       true
+      ],
+      "12": [
+       "<jupyter_text>",
+       true
+      ],
+      "13": [
+       "<jupyter_code>",
+       true
+      ],
+      "14": [
+       "<jupyter_output>",
+       true
+      ],
+      "15": [
+       "<jupyter_script>",
+       true
+      ],
+      "16": [
+       "<empty_output>",
+       true
+      ],
+      "2": [
+       "<|im_end|>",
+       true
+      ],
+      "3": [
+       "<repo_name>",
+       true
+      ],
+      "4": [
+       "<reponame>",
+       true
+      ],
+      "5": [
+       "<file_sep>",
+       true
+      ],
+      "6": [
+       "<filename>",
+       true
+      ],
+      "7": [
+       "<gh_stars>",
+       true
+      ],
+      "8": [
+       "<issue_start>",
+       true
+      ],
+      "9": [
+       "<issue_comment>",
+       true
+      ]
+     },
+     "representation": {
+      "added_tokens_decoder": true,
+      "special_tokens_map": true,
+      "tokenizer_json": true
+     },
+     "roles": {
+      "bos": "<|endoftext|>",
+      "cls": null,
+      "eos": "<|endoftext|>",
+      "mask": null,
+      "pad": null,
+      "sep": null,
+      "unk": "<|endoftext|>"
+     }
+    }
+   }
+  },
+  "tokenizer_config": {
+   "files": [
+    "tokenizer_config.json"
+   ],
+   "hash": "da1b2cbc3a8093d688885837090a7f67713b7de6b608ff67d895179179fabf5c",
+   "key": "tokenizer_config",
+   "kind": "tokenizer_config",
+   "sha256_raw": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424",
+   "summary": {
+    "auto_map": null
+   }
+  },
+  "tokenizer_merges": {
+   "files": [
+    "tokenizer.json"
+   ],
+   "hash": "3d6f4016bc9b70ea16f0f01b1dadb4504ad99c5eaa8584b81997dc65168e136b",
+   "key": "tokenizer_merges",
+   "kind": "tokenizer_merges",
+   "sha256_raw": null,
+   "summary": {
+    "count": 48900,
+    "merges_txt_agrees": true
+   }
+  },
+  "tokenizer_vocab": {
+   "files": [
+    "tokenizer.json"
+   ],
+   "hash": "cacfb388aaf43ea87273192c89695af361ae0821bb832a6ef7a164045837df3e",
+   "key": "tokenizer_vocab",
+   "kind": "tokenizer_vocab",
+   "sha256_raw": null,
+   "summary": {
+    "size": 49152,
+    "vocab_json_agrees": true
+   }
+  }
+ },
+ "spec": "aibom-n components 0.2"
+}

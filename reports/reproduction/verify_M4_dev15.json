@@ -1,0 +1,68 @@
+{
+  "package": {
+    "signed": true,
+    "signature_valid": true,
+    "pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+    "trusted_key": true,
+    "files_ok": true,
+    "file_errors": [],
+    "ok": true
+  },
+  "model": "openai/gpt-oss-20b@6cee5e81ee",
+  "compared_slots": 2215179,
+  "derived_buffers_absent": 0,
+  "derived_buffers_added": 0,
+  "tied_head_absent": 0,
+  "tied_head_explicit": 0,
+  "missing_slots": 0,
+  "extra_slots": 0,
+  "exact_slots": 2215179,
+  "revoked_slots": 0,
+  "canonical": {
+    "version": 1,
+    "matched_only_canonical": 0,
+    "cosine_min": 1.0,
+    "cosine_median": 1.0
+  },
+  "matched_slots": 2215179,
+  "uncertain_slots": 0,
+  "mismatched_slots": 0,
+  "low_energy_slots": 0,
+  "match_share_core": 1.0,
+  "match_share_basis": "core slots",
+  "sketch_cosine_min": 1.0,
+  "sketch_cosine_median": 1.0,
+  "flagged": [],
+  "mismatch_by_layer": {},
+  "candidate_dtypes": [
+    "BF16",
+    "MXFP4"
+  ],
+  "verdict": "exact",
+  "components": {
+    "changed": [],
+    "added": [],
+    "removed": [],
+    "same": [
+      "chat_template",
+      "config",
+      "generation_config",
+      "special_tokens",
+      "tokenizer_config",
+      "tokenizer_merges",
+      "tokenizer_vocab"
+    ],
+    "warnings": [],
+    "special_rule": "v1",
+    "detail": {},
+    "outside": {},
+    "present": {
+      "remote_code": [],
+      "pickle": [],
+      "executable": [],
+      "auto_map": false
+    },
+    "verdict": "same",
+    "seconds": 1.415
+  }
+}

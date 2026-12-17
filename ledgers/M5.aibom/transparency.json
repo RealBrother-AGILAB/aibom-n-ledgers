@@ -1,0 +1,22 @@
+{
+ "format": "aibom-n transparency 1",
+ "leaf": {
+  "manifest_sha256": "373179cd9ad18e829ed5191137353ffc5609d3b5b90179062e9050640312b0ec",
+  "issuer_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "origin_hash": "5ac25d143c63c6a98a3c62de556e08e0e7135a07258a898d0c4a788f5b558e03",
+  "model": "ibm-granite/granite-3.1-3b-a800m-base@d4dd87aa3a",
+  "time": "2026-12-16T08:11:18+00:00"
+ },
+ "index": 9,
+ "audit_path": [
+  "d3baac7e4d5aef7f8cc8ec383ec8dc5ff7ee17d335473ddada087803c158201a",
+  "55c7280e0fa53a048eb7869e685d7b909d2c809bb6a3ab536a5235a2a63fc808"
+ ],
+ "sth": {
+  "size": 10,
+  "root": "4f3217d09ed318afefc90c86f544c5339aa21d72d0fa3ec3fdbf43442ead5771",
+  "time": "2026-12-16T08:11:18+00:00",
+  "log_pubkey": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99",
+  "signature": "477c69a683814b5c8cbb76edcd03152aad74a848274f9300770ed0604bb07e2e2a9536a8d56feaf34e5274bb70727cd7ef937abab428242a467330d62b163709"
+ }
+}

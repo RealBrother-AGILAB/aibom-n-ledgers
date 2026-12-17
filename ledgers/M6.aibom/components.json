@@ -1,0 +1,229 @@
+{
+ "components": {
+  "config": {
+   "files": [
+    "config.json"
+   ],
+   "hash": "47b4725430cffb1c8db61f7afe64852b13225b13a37fa10fbc6631c5a8abe87d",
+   "key": "config",
+   "kind": "config",
+   "sha256_raw": "3643aa880d2f1c9b418156269ae791c73e5612d6b6b6fde0724d927cf89b6335",
+   "summary": {
+    "architectures": [
+     "OlmoeForCausalLM"
+    ],
+    "auto_map": null,
+    "quantization_config": false
+   }
+  },
+  "generation_config": {
+   "files": [
+    "generation_config.json"
+   ],
+   "hash": "2011ef835554fe25ef98b8352ec8b7ee150a32bb5f28c5ef92d061e8b7157eea",
+   "key": "generation_config",
+   "kind": "generation_config",
+   "sha256_raw": "d77272ffaa7e62a904e8e130bb25ab11585bd4a5026e388d6d682e4b82892ce2",
+   "summary": {
+    "eos_token_id": 50279,
+    "pad_token_id": 1
+   }
+  },
+  "special_tokens": {
+   "files": [
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "special_tokens_map.json"
+   ],
+   "hash": "d149dfdfeadb7f2e7273323569bed09ee380e6abb5082eced778fdf209af147f",
+   "key": "special_tokens",
+   "kind": "special_tokens",
+   "sha256_raw": null,
+   "summary": {
+    "added": 28,
+    "parts": {
+     "added_tokens": "51e5460b82ef25ce09e0718490caeababa8146e8ce2572b0909bb079d8a43b6c",
+     "added_tokens_decoder": "b04342a93d97f97f90db0d37589cd5c2b4d75bf29e79ef08fad4418e07cea97d",
+     "roles_special_tokens_map": "42b73c85991975aa162402e1f67007f863ff709d93e45d467725e589707b3039",
+     "roles_tokenizer_config": "04bf6eec2fb3f0da55d15d8a3bb8f8a891e2622980a9bedca0f3e495b4f24c74"
+    },
+    "roles": {
+     "bos_token": null,
+     "eos_token": "<|endoftext|>",
+     "pad_token": "<|padding|>",
+     "unk_token": null
+    },
+    "semantics": {
+     "add_bos": false,
+     "added": {
+      "0": [
+       "|||IP_ADDRESS|||",
+       false
+      ],
+      "1": [
+       "<|padding|>",
+       true
+      ],
+      "50254": [
+       "                        ",
+       false
+      ],
+      "50255": [
+       "                       ",
+       false
+      ],
+      "50256": [
+       "                      ",
+       false
+      ],
+      "50257": [
+       "                     ",
+       false
+      ],
+      "50258": [
+       "                    ",
+       false
+      ],
+      "50259": [
+       "                   ",
+       false
+      ],
+      "50260": [
+       "                  ",
+       false
+      ],
+      "50261": [
+       "                 ",
+       false
+      ],
+      "50262": [
+       "                ",
+       false
+      ],
+      "50263": [
+       "               ",
+       false
+      ],
+      "50264": [
+       "              ",
+       false
+      ],
+      "50265": [
+       "             ",
+       false
+      ],
+      "50266": [
+       "            ",
+       false
+      ],
+      "50267": [
+       "           ",
+       false
+      ],
+      "50268": [
+       "          ",
+       false
+      ],
+      "50269": [
+       "         ",
+       false
+      ],
+      "50270": [
+       "        ",
+       false
+      ],
+      "50271": [
+       "       ",
+       false
+      ],
+      "50272": [
+       "      ",
+       false
+      ],
+      "50273": [
+       "     ",
+       false
+      ],
+      "50274": [
+       "    ",
+       false
+      ],
+      "50275": [
+       "   ",
+       false
+      ],
+      "50276": [
+       "  ",
+       false
+      ],
+      "50277": [
+       "|||EMAIL_ADDRESS|||",
+       false
+      ],
+      "50278": [
+       "|||PHONE_NUMBER|||",
+       false
+      ],
+      "50279": [
+       "<|endoftext|>",
+       true
+      ]
+     },
+     "representation": {
+      "added_tokens_decoder": true,
+      "special_tokens_map": true,
+      "tokenizer_json": true
+     },
+     "roles": {
+      "bos": null,
+      "cls": null,
+      "eos": "<|endoftext|>",
+      "mask": null,
+      "pad": "<|padding|>",
+      "sep": null,
+      "unk": null
+     }
+    }
+   }
+  },
+  "tokenizer_config": {
+   "files": [
+    "tokenizer_config.json"
+   ],
+   "hash": "43e31c48f0b056ace67a88768f11e5cbe68e07bde45c1ebdef79258c6e255e9b",
+   "key": "tokenizer_config",
+   "kind": "tokenizer_config",
+   "sha256_raw": "78a839c7851f14f9fb30e664c2b46166dc0628f2900679e5ec160656f702edff",
+   "summary": {
+    "auto_map": null
+   }
+  },
+  "tokenizer_merges": {
+   "files": [
+    "tokenizer.json"
+   ],
+   "hash": "ea951763a921951b9697c8772be1c3bc51865881d879bd478a717f619a3b4d48",
+   "key": "tokenizer_merges",
+   "kind": "tokenizer_merges",
+   "sha256_raw": null,
+   "summary": {
+    "count": 50009,
+    "merges_txt_agrees": null
+   }
+  },
+  "tokenizer_vocab": {
+   "files": [
+    "tokenizer.json"
+   ],
+   "hash": "a3612af13f73c853b5fa4f7eaf49023fae4cb19fcff40ebabcf37bdc866db0ef",
+   "key": "tokenizer_vocab",
+   "kind": "tokenizer_vocab",
+   "sha256_raw": null,
+   "summary": {
+    "size": 50280,
+    "vocab_json_agrees": null
+   }
+  }
+ },
+ "spec": "aibom-n components 0.2"
+}

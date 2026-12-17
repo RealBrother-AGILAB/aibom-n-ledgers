@@ -1,0 +1,22 @@
+{
+ "format": "aibom-n transparency 1",
+ "leaf": {
+  "manifest_sha256": "317ee7bc691328690814c751cfbe3a9fb234fa79b6d5d9c4ad9569837beb7370",
+  "issuer_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "origin_hash": "429008178b989e2bce0d2b714e10022a027f3b0dec6d35c1fa4e6a9772d13a9b",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct@989aa7980e",
+  "time": "2026-12-16T14:17:51+00:00"
+ },
+ "index": 12,
+ "audit_path": [
+  "5caa0799f8db3a3675ae5084345e0d9594e0d933b612a27a175cda62470cf707",
+  "55c7280e0fa53a048eb7869e685d7b909d2c809bb6a3ab536a5235a2a63fc808"
+ ],
+ "sth": {
+  "size": 13,
+  "root": "c84155161e50fdedbf8cf46afe7d2b144334aef75532f08678e4f035c04009d4",
+  "time": "2026-12-16T14:17:51+00:00",
+  "log_pubkey": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99",
+  "signature": "6334fae9c422012eb83c565c409c9a8d63bec0d7557679bfd70c9b30a132026fb81850991791f791bfdb95f4f32c90f261a4d2f638ca04c7de0b64ceace1110d"
+ }
+}

@@ -1,0 +1,5 @@
+verdict   REQUANTIZED
+package   signature valid; files ok
+slots     86,803 compared, 115 bit-exact
+          86,803 matched, 0 uncertain, 0 mismatched (sketch cos min 0.9982, median 0.9996)
+parts     changed: config, generation_config  WARN GENCFG_CHANGED

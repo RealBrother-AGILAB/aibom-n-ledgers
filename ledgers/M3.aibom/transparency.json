@@ -1,0 +1,23 @@
+{
+ "format": "aibom-n transparency 1",
+ "leaf": {
+  "manifest_sha256": "acff874e226c1a0f58ebcc985f90e166c941a724cc2a1a084e9e1d14c7419763",
+  "issuer_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "origin_hash": "541286fe262ed85d3c0cddbd489f732ae52593e9db61482465c4f055dda05d93",
+  "model": "HuggingFaceTB/SmolLM2-135M@93efa2f097",
+  "time": "2026-12-16T14:15:16+00:00"
+ },
+ "index": 11,
+ "audit_path": [
+  "11017211a6da3ad31b0d36fad99b69bade3b0c670e392ab77c8d5f7459028c98",
+  "553c9634df16825e66c35b3f3cfd5abc852918e2c123b81dca357e776fbd2acc",
+  "55c7280e0fa53a048eb7869e685d7b909d2c809bb6a3ab536a5235a2a63fc808"
+ ],
+ "sth": {
+  "size": 12,
+  "root": "430e74119af4219ffc5ea23508ed5686d7be45faf2efa8bb3d4aace362c6783c",
+  "time": "2026-12-16T14:15:16+00:00",
+  "log_pubkey": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99",
+  "signature": "b8d28b2444fb7d99e3fcd247606793e8378bd3a5899313520bb50d33478b7ac626a37af55090ba72b95ad9d8df6875ef1352c131c4b40290b61a9bbdc1da7909"
+ }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these ledgers, please cite them as below."
+title: "AIBOM-N ledgers for public models (release PUB1e, preview)"
+type: dataset
+authors:
+  - name: "RealBrother Inc. / AGI Lab"
+license: CC-BY-4.0
+version: "pub1e-preview"
+date-released: "2026-12-17"
+keywords: [AI bill of materials, AIBOM, model provenance, quantization, CycloneDX, transparency log]

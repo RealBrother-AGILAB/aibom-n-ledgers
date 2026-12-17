@@ -1,0 +1,7 @@
+verdict   REQUANTIZED
+package   signature valid; files ok
+slots     251,330 compared, 1 bit-exact
+          251,330 matched, 0 uncertain, 0 mismatched (sketch cos min 0.9009, median 0.9943)
+          129,397 matched only in canonical form (scale folding, canonical cos min 0.8225, median 0.9943)
+parts     changed: config
+head      explicit copy of the tied output head (same as this release's embedding; not a new part)

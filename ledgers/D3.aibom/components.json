@@ -1,0 +1,245 @@
+{
+ "components": {
+  "chat_template": {
+   "files": [
+    "tokenizer_config.json"
+   ],
+   "hash": "39469932bd184aad7506d60d1dfb1a9b48b669a3024af46053663cca29fe05f6",
+   "key": "chat_template",
+   "kind": "chat_template",
+   "sha256_raw": "901ba131cd2f9089412b3c8db39aca374418f318e37572ec022c3f2d552f5207",
+   "summary": {
+    "chars": {
+     "default": 2507
+    },
+    "names": [
+     "default"
+    ]
+   }
+  },
+  "config": {
+   "files": [
+    "config.json"
+   ],
+   "hash": "e69a057e67b1b1f836cc2b80e75c2a2f4779b1d092ba0c74fcdd16ecd10f5967",
+   "key": "config",
+   "kind": "config",
+   "sha256_raw": "e287983522ea62fd37a20b920576b51e8e164594d8a3e667925389824886f205",
+   "summary": {
+    "architectures": [
+     "Qwen2ForCausalLM"
+    ],
+    "auto_map": null,
+    "quantization_config": true
+   }
+  },
+  "generation_config": {
+   "files": [
+    "generation_config.json"
+   ],
+   "hash": "b55cff86f578c8340c5d24f380d97989b021618b79a30df0a802c0362b7a0346",
+   "key": "generation_config",
+   "kind": "generation_config",
+   "sha256_raw": "6f2b7ca6221c9e6f064e3c19eac13678ece5cd9d26c7757fd826b486ef5e1212",
+   "summary": {
+    "bos_token_id": 151643,
+    "do_sample": true,
+    "eos_token_id": [
+     151645,
+     151643
+    ],
+    "pad_token_id": 151643,
+    "repetition_penalty": 1.1,
+    "temperature": 0.7,
+    "top_k": 20,
+    "top_p": 0.8
+   }
+  },
+  "special_tokens": {
+   "files": [
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "hash": "2ca58ae8f8b27a0f6907ca8e82d68668e5ee1687c951d03520a6ad0d32214115",
+   "key": "special_tokens",
+   "kind": "special_tokens",
+   "sha256_raw": null,
+   "summary": {
+    "added": 22,
+    "parts": {
+     "added_tokens": "4d442456bfbfa2c16b484f41cdaee2199b3a83ebcdbe96e46b1d04a5bf92b54e",
+     "added_tokens_decoder": "22970580a6a0e31386f0084c8e08239d003f0da4fbaf9f8190afc445dcf5bd8f",
+     "roles_special_tokens_map": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+     "roles_tokenizer_config": "83ffcba0d0d1553a7efb0a06817c95e952d6a665f1c1b7d47707ebc012eb2e0a"
+    },
+    "roles": {
+     "additional_special_tokens": [
+      "<|im_start|>",
+      "<|im_end|>",
+      "<|object_ref_start|>",
+      "<|object_ref_end|>",
+      "<|box_start|>",
+      "<|box_end|>",
+      "<|quad_start|>",
+      "<|quad_end|>",
+      "<|vision_start|>",
+      "<|vision_end|>",
+      "<|vision_pad|>",
+      "<|image_pad|>",
+      "<|video_pad|>"
+     ],
+     "bos_token": null,
+     "eos_token": "<|im_end|>",
+     "pad_token": "<|endoftext|>",
+     "unk_token": null
+    },
+    "semantics": {
+     "add_bos": false,
+     "added": {
+      "151643": [
+       "<|endoftext|>",
+       true
+      ],
+      "151644": [
+       "<|im_start|>",
+       true
+      ],
+      "151645": [
+       "<|im_end|>",
+       true
+      ],
+      "151646": [
+       "<|object_ref_start|>",
+       true
+      ],
+      "151647": [
+       "<|object_ref_end|>",
+       true
+      ],
+      "151648": [
+       "<|box_start|>",
+       true
+      ],
+      "151649": [
+       "<|box_end|>",
+       true
+      ],
+      "151650": [
+       "<|quad_start|>",
+       true
+      ],
+      "151651": [
+       "<|quad_end|>",
+       true
+      ],
+      "151652": [
+       "<|vision_start|>",
+       true
+      ],
+      "151653": [
+       "<|vision_end|>",
+       true
+      ],
+      "151654": [
+       "<|vision_pad|>",
+       true
+      ],
+      "151655": [
+       "<|image_pad|>",
+       true
+      ],
+      "151656": [
+       "<|video_pad|>",
+       true
+      ],
+      "151657": [
+       "<tool_call>",
+       false
+      ],
+      "151658": [
+       "</tool_call>",
+       false
+      ],
+      "151659": [
+       "<|fim_prefix|>",
+       false
+      ],
+      "151660": [
+       "<|fim_middle|>",
+       false
+      ],
+      "151661": [
+       "<|fim_suffix|>",
+       false
+      ],
+      "151662": [
+       "<|fim_pad|>",
+       false
+      ],
+      "151663": [
+       "<|repo_name|>",
+       false
+      ],
+      "151664": [
+       "<|file_sep|>",
+       false
+      ]
+     },
+     "representation": {
+      "added_tokens_decoder": true,
+      "special_tokens_map": false,
+      "tokenizer_json": true
+     },
+     "roles": {
+      "bos": null,
+      "cls": null,
+      "eos": "<|im_end|>",
+      "mask": null,
+      "pad": "<|endoftext|>",
+      "sep": null,
+      "unk": null
+     }
+    }
+   }
+  },
+  "tokenizer_config": {
+   "files": [
+    "tokenizer_config.json"
+   ],
+   "hash": "3ea894f4bb2fb5c68b19e7aa28d8c26dbe603d8c3b07214ad440a6c5b63e1a3f",
+   "key": "tokenizer_config",
+   "kind": "tokenizer_config",
+   "sha256_raw": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+   "summary": {
+    "auto_map": null
+   }
+  },
+  "tokenizer_merges": {
+   "files": [
+    "tokenizer.json"
+   ],
+   "hash": "24fa2ae2a398e50784a1fff678482094af4f63e6783d35686726abacda8dc371",
+   "key": "tokenizer_merges",
+   "kind": "tokenizer_merges",
+   "sha256_raw": null,
+   "summary": {
+    "count": 151387,
+    "merges_txt_agrees": true
+   }
+  },
+  "tokenizer_vocab": {
+   "files": [
+    "tokenizer.json"
+   ],
+   "hash": "63f0750bbb0450872bc24822f4c68baa4e85cf4c4c122186f3b68befa1f1a611",
+   "key": "tokenizer_vocab",
+   "kind": "tokenizer_vocab",
+   "sha256_raw": null,
+   "summary": {
+    "size": 151643,
+    "vocab_json_agrees": true
+   }
+  }
+ },
+ "spec": "aibom-n components 0.2"
+}
