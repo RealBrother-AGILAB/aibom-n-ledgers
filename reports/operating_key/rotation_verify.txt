@@ -1,0 +1,2 @@
+key rotation  OK
+new key signature True, old key signature True, packages 11

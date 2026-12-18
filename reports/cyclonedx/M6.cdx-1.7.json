@@ -5,13 +5,13 @@
   "serialNumber": "urn:uuid:122cd0c5-2fab-50c2-9ee3-a23aefcb5a25",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-16T18:44:05+00:00",
+    "timestamp": "2026-12-18T14:53:18+00:00",
     "tools": {
       "components": [
         {
           "type": "application",
           "name": "aibom-n",
-          "version": "0.2.0.dev16"
+          "version": "0.2.0.dev23"
         }
       ]
     },
@@ -19,6 +19,11 @@
       "type": "machine-learning-model",
       "bom-ref": "model",
       "name": "allenai/OLMoE-1B-7B-0924@6d84c48581",
+      "manufacturer": {
+        "name": "allenai"
+      },
+      "version": "6d84c48581",
+      "purl": "pkg:huggingface/allenai/OLMoE-1B-7B-0924@6d84c48581",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -59,7 +64,7 @@
         },
         {
           "name": "aibom-n:publisher_pubkey_ed25519",
-          "value": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd"
+          "value": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81"
         },
         {
           "name": "aibom-n:slots:total",
@@ -100,6 +105,92 @@
         {
           "name": "aibom-n:tie_word_embeddings",
           "value": "false"
+        },
+        {
+          "name": "aibom-n:manufacturer_source",
+          "value": "repository-owner"
+        },
+        {
+          "name": "aibom-n:transparency:logged_at",
+          "value": "2026-12-18T14:43:53+00:00"
+        },
+        {
+          "name": "aibom-n:transparency:index",
+          "value": "26"
+        },
+        {
+          "name": "aibom-n:transparency:tree_size",
+          "value": "27"
+        },
+        {
+          "name": "aibom-n:transparency:root_sha256",
+          "value": "8bf2f3ed28019b4c3dc90c0905d4dd59dd32576fcb630af85b7bdd4269780048"
+        },
+        {
+          "name": "aibom-n:transparency:log_pubkey_ed25519",
+          "value": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99"
+        }
+      ],
+      "modelCard": {
+        "modelParameters": {
+          "architectureFamily": "moe",
+          "modelArchitecture": "OlmoeForCausalLM"
+        },
+        "properties": [
+          {
+            "name": "aibom-n:n_params",
+            "value": "6919161856"
+          },
+          {
+            "name": "aibom-n:dtypes",
+            "value": "BF16"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "evidence",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/M6.aibom/manifest.json",
+          "comment": "signed AIBOM-N manifest (Ed25519)",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "5c1effb8f5f7b19e9eea1484f7fbc6c1c5eabb23404178a66de5f0ae2922decb"
+            }
+          ]
+        },
+        {
+          "type": "evidence",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/M6.aibom/ledger.parquet",
+          "comment": "AIBOM-N slot ledger: one fingerprint and sketch per neuron, head, KV group, router row, tensor and part",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "920638396096b9e471964be918c1610c3c857f6bca1746ecf5b7b1b60211b124"
+            }
+          ]
+        },
+        {
+          "type": "evidence",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/M6.aibom/components.json",
+          "comment": "AIBOM-N non-weight parts (tokenizer, templates, config, code)",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "90974b97402bd0d60b18185d13de638ea28eb91642e8392338606e4d0b6d9562"
+            }
+          ]
+        },
+        {
+          "type": "log",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/M6.aibom/transparency.json",
+          "comment": "inclusion proof in the AIBOM-N transparency log (RFC 6962 Merkle tree)",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "5d6449201d08552ba91dc0d728d463465f2f16ad0ee5efcc18150040accdb0dc"
+            }
+          ]
         }
       ],
       "components": [

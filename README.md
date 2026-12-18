@@ -1,4 +1,4 @@
-# AIBOM-N ledgers — public models, release PUB1e (preview)
+# AIBOM-N ledgers — public models, release PUB1e
 
 Signed slot-level ledgers for 6 public models and 5 official quantized releases. A ledger records a fingerprint for
 every FFN neuron, attention head, KV group, MoE expert neuron and router row of a model. With the ledger and the
@@ -11,13 +11,18 @@ sketch, which does not change when per-channel scales are folded into the norm w
 model ties its output head to the input embedding. As a result, the official AWQ and GGUF releases are now
 recognised as requantized copies of their master.
 
-> **Preview, provisional key.** These ledgers are signed with a provisional issuer key. They will be re-signed with the
-> company's operating key before the final release. Do not pin the provisional key.
-> - provisional issuer key (Ed25519): `bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd`
+> **Signed with the company's operating key since 2026-12-18.** The preview (`pub1e-preview`) was signed with a
+> provisional key, which is now retired. Only the signed manifests and the log proofs changed. Every
+> `ledger.parquet` and `components.json` is byte-for-byte the file from the preview.
+> - operating issuer key (Ed25519), the one to trust: `24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81`
 > - transparency log operator key (Ed25519): `f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99`
+> - retired provisional issuer key: `bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd`
 >
-> The ledgers are entered in our own RFC 6962 transparency log (`log/`, 21 entries: the 11 PUB1 ledgers followed by
-> the 10 re-issued ones). They are not in the public Sigstore Rekor log.
+> `keys/key_rotation_20261218.json` records the change. It lists the old and new manifest hash of all 11 ledgers and is
+> signed by both the old and the new key.
+>
+> The ledgers are entered in our own RFC 6962 transparency log (`log/`, 32 entries: the 11 PUB1 ledgers, the 10
+> re-issued ones, and the 11 re-signed ones). They are not in the public Sigstore Rekor log.
 
 ## Repository layout
 
@@ -25,13 +30,14 @@ recognised as requantized copies of their master.
 | --- | --- |
 | `ledgers/<ID>.aibom/` | One signed package per model: `manifest.json` (signed), `ledger.parquet` (one row per slot), `components.json` (non-weight parts), `transparency.json` (log inclusion proof) |
 | `log/` | The transparency log: `entries.jsonl` (one leaf per issuance) and `sth.json` (signed tree head) |
-| `keys/` | Public keys only (issuer, log operator) |
+| `keys/` | Public keys only (operating issuer, log operator, retired provisional issuer) and the signed key-rotation statement |
 | `reports/internal/`, `reports/reproduction/` | `aibom-n verify` and `log-verify` outputs, in the issuing environment and in a fresh one |
+| `reports/operating_key/` | Checks of the re-signed ledgers: key rotation, log inclusion of all 11, and one model against its ledger |
 | `reports/cyclonedx/` | CycloneDX 1.6 and 1.7 exports of every ledger |
 | `REPRODUCE_ko.md` | Step-by-step reproduction (Korean) with every model commit |
 
 **One file is a release asset, not in git.** `ledgers/M4.aibom/ledger.parquet` (gpt-oss-20b, 153 MB) is larger than
-GitHub's 100 MiB file limit. Download `M4.ledger.parquet` from the release `pub1e-preview`, save it as
+GitHub's 100 MiB file limit. Download `M4.ledger.parquet` from the release `pub1e`, save it as
 `ledgers/M4.aibom/ledger.parquet`, and check it before use:
 
 ```
@@ -73,7 +79,19 @@ public aibom-n build installed (`reports/reproduction/`).
 | D4 GGUF q4_k_m against M1 | REQUANTIZED, 0 mismatched, 0 extra (132,160 slots match only in canonical form; the tie flag comes from the master ledger, because GGUF does not carry it) |
 | D5 FP8 against M2 | REQUANTIZED, 0 mismatched |
 | Each release against its own ledger | EXACT |
-| Transparency log inclusion, all 11 current ledgers; signed tree head of size 21 | OK, single issuer per origin |
+| Transparency log inclusion of the preview ledgers; signed tree head of size 21 | OK, single issuer per origin |
+
+These runs used the preview ledgers, signed with the provisional key. After re-signing we checked the following with
+aibom-n 0.2.0.dev23 on Windows (`reports/operating_key/`):
+
+| Check | Result |
+| --- | --- |
+| All 11 packages: operating-key signature and file hashes | OK |
+| Key-rotation statement | OK, signed by both keys |
+| Transparency log inclusion, all 11 ledgers; signed tree head of size 32 | OK, issuer change covered by the rotation statement |
+| M3 (SmolLM2-135M) against its re-signed ledger | EXACT, 46,502 of 46,502 slots bit-exact |
+
+The other models were not run again, because their ledger data did not change.
 
 In the issuing environment, the gpt-oss-20b check ran out of memory (7 GB machine). The fresh-environment check
 finished with dev14 at a peak of 6.17 GB. With dev15, which frees each matrix sooner, the peak is 4.83 GB and the
@@ -93,25 +111,31 @@ verdict is the same (`reports/reproduction/verify_M4_dev15.json`). Use dev15 or 
 ## How to verify
 
 ```
-python3 -m venv venv && venv/bin/pip install ./aibom-n          # public build, 0.2.0.dev14 or later
+python3 -m venv venv && venv/bin/pip install ./aibom-n          # public build, 0.2.0.dev17 or later (dev23 on Windows)
 huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct --revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 --local-dir models/M1
-venv/bin/aibom-n verify models/M1 ledgers/M1.aibom --pubkey bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd
-venv/bin/aibom-n log-verify ledgers/M1.aibom --log-pubkey f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99 --log log
+venv/bin/aibom-n verify models/M1 ledgers/M1.aibom --pubkey 24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81
+venv/bin/aibom-n log-verify ledgers/M1.aibom --log-pubkey f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99 --log log --rotation keys/key_rotation_20261218.json
+venv/bin/aibom-n rotation-verify keys/key_rotation_20261218.json
 ```
 
 What you should see:
 
-- For a master: `verdict EXACT` with the compared and bit-exact counts equal, and `log OK`.
+- For a master: `verdict EXACT` with the compared and bit-exact counts equal.
+- For the log: `log OK` and two issuers for the origin, with the change covered by the key-rotation statement.
 - For a derived release: verify it against its master ledger (`REQUANTIZED` expected for all of D1–D5) and against its
   own ledger (`EXACT` expected).
 - For the GGUF: pass the `.gguf` file path instead of a folder.
+
+The log commits to the exact bytes of each `manifest.json`. Do not reformat these files or convert their line endings;
+`.gitattributes` keeps git from doing so.
 
 Commits for all 11 models are in `REPRODUCE_ko.md` and in each ledger's manifest.
 
 ## CycloneDX
 
 `reports/cyclonedx/` holds a CycloneDX export of every ledger, in 1.6 (`<ID>.cdx.json`) and 1.7 (`<ID>.cdx-1.7.json`).
-Both pass the official JSON schemas. They were written by aibom-n 0.2.0.dev16 (`aibom-n export <ledger> --spec-version 1.7`).
+Both pass the official JSON schemas. They were written by aibom-n 0.2.0.dev23 (`aibom-n export <ledger> --spec-version 1.7
+--base-url <published folder>`). For M4, the link to `ledger.parquet` was changed to point to the release asset.
 Property names use the `aibom-n` namespace of the CycloneDX property taxonomy (`docs/taxonomy/aibom-n.md` in aibom-n).
 
 ## Licence and citation

@@ -1,22 +1,24 @@
 {
  "format": "aibom-n transparency 1",
  "leaf": {
-  "manifest_sha256": "413da2216d2ca5f7eceeff4bde2197487d0352293742b893d743e32b79f3d24f",
-  "issuer_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "manifest_sha256": "f0acdda32ed21a5c0ae520c4d956873b8a76f9faceadb82485ba8da512d0b78a",
+  "issuer_pubkey": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81",
   "origin_hash": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
   "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170:q4_k_m",
-  "time": "2026-12-16T14:39:57+00:00"
+  "time": "2026-12-18T14:43:53+00:00"
  },
- "index": 17,
+ "index": 30,
  "audit_path": [
-  "c11fd06cf25a273adb51c5a808c27e7b1b9b28cf13f85a94b419045f51859cfe",
+  "3629296898b51fe2eed436914fa0bc18f2af5b706b9a6baeb1d702eb54696f10",
+  "97f8e4cf9dd86fa050bf4e3184d1680785a7ee6047c0c6fc8a6c6abf12b4175a",
+  "e928d5180d02aced850b4dc8e37bf8459b2e7fa9c8b4eb8d45bdb8d8a4fca13e",
   "0799c0936b143aeedd7abc96c7c764a7bf3c37a82e55abd8d4c955f302b2534e"
  ],
  "sth": {
-  "size": 18,
-  "root": "ca586bffe7049da5b42d8e8e0cce709a6f855ab62e0f390c391feca8a417cce4",
-  "time": "2026-12-16T14:39:57+00:00",
+  "size": 31,
+  "root": "813051961263939523a0bdd319a6ea403f9967e02ae4dac0130fa4531b6df530",
+  "time": "2026-12-18T14:43:53+00:00",
   "log_pubkey": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99",
-  "signature": "d4b45f86ae6231cd1880d4fd05c7ff8f2dd6e9e06ddeea2a2b2cc0713823da1262dda6c395c9df89ffd1631eea2d70818b2cffa9797ab8337c6670a08ee7f20c"
+  "signature": "afe27a790c5d53abdf9dae7fe27bfc87d3d5838c5bfb88cc03972e6117215ac004e97badef77c2ae23172032d1b3ead5dea0523dadbb7b5ad9119f986da6e70a"
  }
 }

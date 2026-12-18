@@ -171,12 +171,13 @@
   "derived_from": {
     "master_ref": 1,
     "master_origin_hash": "9df433be84cd373e6c0eab73e68f14fe6dddaf7a315facfb8cdfc8582b351589",
-    "master_publisher_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+    "master_publisher_pubkey": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81",
     "master_package_signature_valid": true,
     "verdict_against_master": "requantized",
     "match_share_core": 1.0,
     "mismatched_slots": 0,
-    "low_energy_slots": 0
+    "low_energy_slots": 0,
+    "master_publisher_pubkey_previous": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd"
   },
   "components": {
     "spec": "aibom-n components 0.2",
@@ -204,9 +205,14 @@
     "components.json": "fce2a0186ab588ca04ae2705c9ea022757d8d5b91ce75d150b263ba372bcc658",
     "ledger.parquet": "76951f60357a0badb82f1bce0834bb9f497e2c41147eda27147d260545b0da58"
   },
-  "publisher_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "publisher_pubkey": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81",
+  "resigned": {
+    "previous_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+    "time": "2026-12-18T14:22:47+00:00",
+    "tool": "aibom-n 0.2.0.dev17"
+  },
   "signature": {
     "alg": "Ed25519",
-    "value": "d4843b7b7c5dd170643386cdea2be871d74aa247bf5cc027e8ea0da39d19f35580a97ba4a84eddbdf9b938482fa9b24668b568f126e4b55b98a7cdc24dce0801"
+    "value": "3fbabf88593b9769ca8f355fd06d7322b270fe3fe51f4906604f9f378058faffc1a4f5d9be1ffc826b617b54f2558e579a33e879d31216b1ab2f42f78e6d6a06"
   }
 }

@@ -1,0 +1,69 @@
+{
+  "type": "aibom-n/key-rotation/v1",
+  "old_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "new_pubkey": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81",
+  "time": "2026-12-18T14:22:47+00:00",
+  "reason": "provisional key replaced by operating key",
+  "tool": "aibom-n 0.2.0.dev17",
+  "packages": [
+    {
+      "id": "M1",
+      "old_manifest_sha256": "317ee7bc691328690814c751cfbe3a9fb234fa79b6d5d9c4ad9569837beb7370",
+      "new_manifest_sha256": "211242ecb7e87ba40b1a5781eb504e4b55724ff32e15d3b8b2915387e4b71e36"
+    },
+    {
+      "id": "M2",
+      "old_manifest_sha256": "0f00b03c7eb9b1a5d091df5fba81eebaf927dd21be5fab77bf7a6f5c567993c1",
+      "new_manifest_sha256": "af7744cd4ec9563f5a58ef2bffc2bdacefa3a9e0f0a84409caa18bc61bf74f90"
+    },
+    {
+      "id": "M3",
+      "old_manifest_sha256": "acff874e226c1a0f58ebcc985f90e166c941a724cc2a1a084e9e1d14c7419763",
+      "new_manifest_sha256": "f9c46b686dff50ce9290f39dff7ad9d0eef11b3ae3e73a0a7fff592d71af0f4a"
+    },
+    {
+      "id": "M4",
+      "old_manifest_sha256": "ccc5574d8a9a26877c80d443039ffb2ab5a3361a32a67654ea9800bb3ea7adbe",
+      "new_manifest_sha256": "24a34fa65b069bd86d956b97711c5608205682b3763f250b10a692eb03ddf712"
+    },
+    {
+      "id": "M5",
+      "old_manifest_sha256": "373179cd9ad18e829ed5191137353ffc5609d3b5b90179062e9050640312b0ec",
+      "new_manifest_sha256": "1bcbf9f10e4027301724d1afd05f7b8edd40a2d3714ba18123590d2771444d65"
+    },
+    {
+      "id": "M6",
+      "old_manifest_sha256": "91b18a3533e079dce221b6fad57057696d4f6268521ea162b4e8502497b63a59",
+      "new_manifest_sha256": "5c1effb8f5f7b19e9eea1484f7fbc6c1c5eabb23404178a66de5f0ae2922decb"
+    },
+    {
+      "id": "D1",
+      "old_manifest_sha256": "7888394f2014b16a8f4254c12567789038762e90a9358f8a9a35f4f9f784981d",
+      "new_manifest_sha256": "ebccb118e78013715598631e1ef5d8af45355a2245bfb9a656aceb350a605f6b"
+    },
+    {
+      "id": "D2",
+      "old_manifest_sha256": "b3a79a1788a3fad4208007ecf2fe511fa0b75d4766e2b5de2663d39ef35b366c",
+      "new_manifest_sha256": "f9d7a51eb14878016c7fbd32c179f8949c0d029848e2a0a7ea560b2b1f8011df"
+    },
+    {
+      "id": "D3",
+      "old_manifest_sha256": "9e8c3e14a899b882ccd82450efb981f470fe5324f75c3adc1d242ab484469247",
+      "new_manifest_sha256": "1d86f7eb501090b65deb7723f85c1b78fb51044ef74c08ef418a158e3803c257"
+    },
+    {
+      "id": "D4",
+      "old_manifest_sha256": "413da2216d2ca5f7eceeff4bde2197487d0352293742b893d743e32b79f3d24f",
+      "new_manifest_sha256": "f0acdda32ed21a5c0ae520c4d956873b8a76f9faceadb82485ba8da512d0b78a"
+    },
+    {
+      "id": "D5",
+      "old_manifest_sha256": "ffa2d76b7ebb6afd2730cd8c9cdb7b6080cda0897604a319be6aa5c1dfea6e6c",
+      "new_manifest_sha256": "3fda87a2aa1181db03f4ab4cf2902db39be8fe86fdeadad3e6b9343d5908bad0"
+    }
+  ],
+  "signatures": {
+    "new": "febf8938505eb19eb580c1b53f4040c687eeeeaa354c595e1942b5fda0de86499831cf8eac99675b51c2f8df197f2d0587ccaece78d260aa5d66ae4719cb6701",
+    "old": "4536aceb09c141f3203af6050507eb4b5b6e97fb13f6cf855e4608d6104f2a88da317441fde09dbbbc0635852879a106842a522bc86614b9de6b508fe9972709"
+  }
+}

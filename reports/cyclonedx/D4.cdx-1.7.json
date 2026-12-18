@@ -5,13 +5,13 @@
   "serialNumber": "urn:uuid:62338a55-b214-5c86-b0a0-6de2fe3436e3",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-16T18:44:12+00:00",
+    "timestamp": "2026-12-18T14:54:34+00:00",
     "tools": {
       "components": [
         {
           "type": "application",
           "name": "aibom-n",
-          "version": "0.2.0.dev16"
+          "version": "0.2.0.dev23"
         }
       ]
     },
@@ -19,6 +19,10 @@
       "type": "machine-learning-model",
       "bom-ref": "model",
       "name": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170:q4_k_m",
+      "manufacturer": {
+        "name": "Qwen"
+      },
+      "version": "91cad51170:q4_k_m",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -87,7 +91,7 @@
         },
         {
           "name": "aibom-n:publisher_pubkey_ed25519",
-          "value": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd"
+          "value": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81"
         },
         {
           "name": "aibom-n:slots:total",
@@ -135,7 +139,93 @@
         },
         {
           "name": "aibom-n:derived_from:publisher_pubkey_ed25519",
-          "value": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd"
+          "value": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81"
+        },
+        {
+          "name": "aibom-n:manufacturer_source",
+          "value": "repository-owner"
+        },
+        {
+          "name": "aibom-n:transparency:logged_at",
+          "value": "2026-12-18T14:43:53+00:00"
+        },
+        {
+          "name": "aibom-n:transparency:index",
+          "value": "30"
+        },
+        {
+          "name": "aibom-n:transparency:tree_size",
+          "value": "31"
+        },
+        {
+          "name": "aibom-n:transparency:root_sha256",
+          "value": "813051961263939523a0bdd319a6ea403f9967e02ae4dac0130fa4531b6df530"
+        },
+        {
+          "name": "aibom-n:transparency:log_pubkey_ed25519",
+          "value": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99"
+        }
+      ],
+      "modelCard": {
+        "modelParameters": {
+          "architectureFamily": "llama",
+          "modelArchitecture": "gguf:qwen2"
+        },
+        "properties": [
+          {
+            "name": "aibom-n:n_params",
+            "value": "1777088000"
+          },
+          {
+            "name": "aibom-n:dtypes",
+            "value": "GGUF_F32,GGUF_Q4_K,GGUF_Q6_K"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "evidence",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/D4.aibom/manifest.json",
+          "comment": "signed AIBOM-N manifest (Ed25519)",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f0acdda32ed21a5c0ae520c4d956873b8a76f9faceadb82485ba8da512d0b78a"
+            }
+          ]
+        },
+        {
+          "type": "evidence",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/D4.aibom/ledger.parquet",
+          "comment": "AIBOM-N slot ledger: one fingerprint and sketch per neuron, head, KV group, router row, tensor and part",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "5c25754cb511e618857b35821b8a8f26e6d8f35e0909f3393f58c7b06a9ba71e"
+            }
+          ]
+        },
+        {
+          "type": "evidence",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/D4.aibom/components.json",
+          "comment": "AIBOM-N non-weight parts (tokenizer, templates, config, code)",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "31d362190d77d851db42fa7d3fd0180a06ae0d4dc97455d372cb3a17037bf9ad"
+            }
+          ]
+        },
+        {
+          "type": "log",
+          "url": "https://raw.githubusercontent.com/RealBrother-AGILAB/aibom-n-ledgers/pub1e/ledgers/D4.aibom/transparency.json",
+          "comment": "inclusion proof in the AIBOM-N transparency log (RFC 6962 Merkle tree)",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7a9f8ef8a381e98c94ac7d6e560925509e74cb37775db4bceb2d8715c9f819c0"
+            }
+          ]
         }
       ],
       "components": [

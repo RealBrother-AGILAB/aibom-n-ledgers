@@ -199,9 +199,14 @@
     "components.json": "1c5c24849b1b882b40716623a9a992a2be1689b3af118793a0d787cc08ddedb1",
     "ledger.parquet": "63e176c6caeba63bd8c1b175ff6dba538d2a82d8d40b689b569c692f725053f8"
   },
-  "publisher_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "publisher_pubkey": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81",
+  "resigned": {
+    "previous_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+    "time": "2026-12-18T14:22:37+00:00",
+    "tool": "aibom-n 0.2.0.dev17"
+  },
   "signature": {
     "alg": "Ed25519",
-    "value": "9409c79a557cb767b26d041284bf7bc63ab15a429c0005675054623bea7c389510156541de185d621f6059b6319fcfc14a4219de876ddfd995c8c0496c5a7501"
+    "value": "76056936f0ad6c39fbda96d2a978e87e831c3d9caffc4d7689d4a634f44c5d5e236ba7c3bced558a801031d951fd955acc9603d01c0a81b4b9c9a4671e718c01"
   }
 }

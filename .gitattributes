@@ -1,3 +1,6 @@
 *.parquet binary -diff
 *.jsonl text eol=lf
 *.json text eol=lf
+# signed manifests are hashed byte for byte by the transparency log: never convert their line endings
+ledgers/*/manifest.json -text
+keys/key_rotation_*.json -text

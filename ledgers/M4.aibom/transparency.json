@@ -1,22 +1,22 @@
 {
  "format": "aibom-n transparency 1",
  "leaf": {
-  "manifest_sha256": "ccc5574d8a9a26877c80d443039ffb2ab5a3361a32a67654ea9800bb3ea7adbe",
-  "issuer_pubkey": "bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd",
+  "manifest_sha256": "24a34fa65b069bd86d956b97711c5608205682b3763f250b10a692eb03ddf712",
+  "issuer_pubkey": "24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81",
   "origin_hash": "1565cb9036d7bfe2e38fff72ae0ea2c93767507412db770d164b6a87c7c1f6ad",
   "model": "openai/gpt-oss-20b@6cee5e81ee",
-  "time": "2026-12-16T15:16:49+00:00"
+  "time": "2026-12-18T14:43:53+00:00"
  },
- "index": 20,
+ "index": 24,
  "audit_path": [
-  "02b4e53606acb7f47811e18d13b61d40776771b7bcfd4a771612e63b666d7871",
+  "e928d5180d02aced850b4dc8e37bf8459b2e7fa9c8b4eb8d45bdb8d8a4fca13e",
   "0799c0936b143aeedd7abc96c7c764a7bf3c37a82e55abd8d4c955f302b2534e"
  ],
  "sth": {
-  "size": 21,
-  "root": "cf5b40d0e0894094f34a77cbb45943ae5b0145ef9f72ffce2aeb0e4abc8c3b9d",
-  "time": "2026-12-16T15:16:49+00:00",
+  "size": 25,
+  "root": "c744003150840e83b12b9861468a5f6097902a7906123da82cf371e5eae6913b",
+  "time": "2026-12-18T14:43:53+00:00",
   "log_pubkey": "f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99",
-  "signature": "5e386cbc9ab44190a87d34ec173226c289f58ffeb2ac31b10c4896e99e67355c720f7f601fb3b17c9ed87b5aa90d7fbe149cc06d77d0f39ed46b2bf52e61750f"
+  "signature": "5e8f9c6b963bddc65ea56e8f863b64cbcdb8afc61355906c8190aaba8a1ac92bef1f6932ea25427d649ddc9ee8168c94d062079c6a65d792d796e3650ec3570a"
  }
 }

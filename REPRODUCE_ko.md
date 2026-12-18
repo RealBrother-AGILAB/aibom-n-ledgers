@@ -2,15 +2,16 @@
 
 이 절차서만 보고, 공개본 도구와 Hugging Face에서 받은 모델로 같은 결과를 다시 얻는 방법이다.
 
-> 이 판의 원장은 **임시 발급자 키**로 서명했다. 정식 공개 전에 운영 키로 다시 서명한다.
-> - 임시 발급자 공개키: `bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd`
+> 이 판의 원장은 2026-12-18부터 **운영 키**로 서명되어 있다. 원장 데이터는 미리보기(`pub1e-preview`)와 같고 서명 파일만 바뀌었다.
+> - 운영 발급자 공개키: `24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81`
+> - 폐기한 임시 발급자 공개키: `bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd`
 > - 투명성 로그 운영자 공개키: `f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99`
 
 ## 1. 준비
 
 ```
 python3 -m venv venv
-venv/bin/pip install ./aibom-n            # 공개본 aibom-n 0.2.0.dev14 이상 (메모리 8GB 미만이면 dev15 이상)
+venv/bin/pip install ./aibom-n            # 공개본 aibom-n 0.2.0.dev17 이상 (Windows는 dev23 이상)
 ```
 
 모델은 아래 커밋 그대로 받는다. 커밋이 다르면 EXACT가 나오지 않는다.
@@ -36,7 +37,7 @@ huggingface-cli download <저장소> --revision <커밋> --local-dir models/<ID>
 ## 2. 마스터 검증
 
 ```
-aibom-n verify models/M1 ledgers/M1.aibom --pubkey bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd
+aibom-n verify models/M1 ledgers/M1.aibom --pubkey 24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81
 ```
 
 기대 결과: `verdict EXACT`, `N compared, N bit-exact`(두 수가 같음), `parts same`.
@@ -46,8 +47,8 @@ aibom-n verify models/M1 ledgers/M1.aibom --pubkey bd8c17c2348d965754c66044a80d9
 파생본은 두 번 검증한다.
 
 ```
-aibom-n verify models/D1 ledgers/M1.aibom --pubkey bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd     # 마스터 대비
-aibom-n verify models/D1 ledgers/D1.aibom --pubkey bd8c17c2348d965754c66044a80d9f85f6ab2e2ddc4b800bc4a3a0d0d5b61bfd     # 자기 원장 대비
+aibom-n verify models/D1 ledgers/M1.aibom --pubkey 24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81     # 마스터 대비
+aibom-n verify models/D1 ledgers/D1.aibom --pubkey 24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81     # 자기 원장 대비
 ```
 
 기대 결과: 마스터 대비 `verdict REQUANTIZED`, `0 mismatched`. 자기 원장 대비 `verdict EXACT`.
@@ -61,12 +62,13 @@ D1(AWQ)과 D4(GGUF)는 마스터 대비 결과에 두 줄이 더 나온다.
 ## 4. 투명성 로그 검증
 
 ```
-aibom-n log-verify ledgers/M1.aibom --log-pubkey f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99 --log log
+aibom-n log-verify ledgers/M1.aibom --log-pubkey f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99 --log log --rotation keys/key_rotation_20261218.json
+aibom-n rotation-verify keys/key_rotation_20261218.json
 ```
 
-기대 결과: `log OK`, 이 origin의 첫 발급자가 이 패키지.
+기대 결과: `log OK`, 발급자 2개(임시 키, 운영 키), 발급자 변경은 두 키가 서명한 교체 기록으로 설명됨. 교체 기록은 `key rotation  OK`.
 
-로그에는 21개 항목이 있다. 1~11번은 PUB1 원장, 12~21번은 이번에 다시 발급한 원장이다. 옛 항목은 지우지 않는다.
+로그에는 32개 항목이 있다. 1~11번은 PUB1 원장, 12~21번은 다시 발급한 원장, 22~32번은 운영 키로 다시 서명한 원장이다. 옛 항목은 지우지 않는다.
 
 ## 5. 이 판에 없는 것
 
@@ -78,7 +80,7 @@ aibom-n log-verify ledgers/M1.aibom --log-pubkey f208e053f820c69fc469bb0b9466b69
 
 ## 6. gpt-oss-20b 원장 파일
 
-`ledgers/M4.aibom/ledger.parquet`(153MB)은 GitHub 파일 한도(100MiB)를 넘어 저장소에 없다. 릴리스 `pub1e-preview`의 `M4.ledger.parquet`를 받아 그 자리에 두고, sha256이 `a9a3e3aae96355c2d453a9f883f91b8a7689f58534e3104bfd545c25bc6cb0f7`인지 확인한다. 서명된 manifest에도 같은 값이 고정되어 있다.
+`ledgers/M4.aibom/ledger.parquet`(153MB)은 GitHub 파일 한도(100MiB)를 넘어 저장소에 없다. 릴리스 `pub1e`의 `M4.ledger.parquet`를 받아 그 자리에 두고, sha256이 `a9a3e3aae96355c2d453a9f883f91b8a7689f58534e3104bfd545c25bc6cb0f7`인지 확인한다. 서명된 manifest에도 같은 값이 고정되어 있다.
 
 ## 7. 메모리
 
