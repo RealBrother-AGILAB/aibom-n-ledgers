@@ -11,7 +11,8 @@
 
 ```
 python3 -m venv venv
-venv/bin/pip install ./aibom-n            # 공개본 aibom-n 0.2.0.dev17 이상 (Windows는 dev23 이상)
+venv/bin/pip install https://github.com/RealBrother-AGILAB/aibom-n/releases/download/v0.2.0.dev23/aibom_n-0.2.0.dev23-py3-none-any.whl
+# 또는 코드 저장소를 받은 경우: venv/bin/pip install ./aibom-n   (공개본 0.2.0.dev17 이상, Windows는 dev23 이상)
 ```
 
 모델은 아래 커밋 그대로 받는다. 커밋이 다르면 EXACT가 나오지 않는다.

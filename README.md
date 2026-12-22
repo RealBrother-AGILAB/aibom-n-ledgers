@@ -111,7 +111,8 @@ verdict is the same (`reports/reproduction/verify_M4_dev15.json`). Use dev15 or 
 ## How to verify
 
 ```
-python3 -m venv venv && venv/bin/pip install ./aibom-n          # public build, 0.2.0.dev17 or later (dev23 on Windows)
+python3 -m venv venv && venv/bin/pip install https://github.com/RealBrother-AGILAB/aibom-n/releases/download/v0.2.0.dev23/aibom_n-0.2.0.dev23-py3-none-any.whl
+#   or from a clone of the code repository: venv/bin/pip install ./aibom-n   (0.2.0.dev17 or later, dev23 on Windows)
 huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct --revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 --local-dir models/M1
 venv/bin/aibom-n verify models/M1 ledgers/M1.aibom --pubkey 24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81
 venv/bin/aibom-n log-verify ledgers/M1.aibom --log-pubkey f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99 --log log --rotation keys/key_rotation_20261218.json
