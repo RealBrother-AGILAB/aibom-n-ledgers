@@ -71,6 +71,11 @@ its PUB1 ledger, because of the canonical sketch column.
 Each check was run twice: once in the issuing environment, and once in a fresh virtual environment with only the
 public aibom-n build installed (`reports/reproduction/`).
 
+These runs used aibom-n builds older than 0.2.0.dev30. From dev30, `verify` also compares each slot of a copy stored
+in another precision with the other slots of the same kind in the same layer
+([release notes](https://github.com/RealBrother-AGILAB/aibom-n/releases/tag/v0.2.0.dev30)). This affects the checks of D1–D5 against their
+masters, which have not been re-run with dev30. Checks of a model against its own ledger are not affected.
+
 | Check | Result (fresh environment) |
 | --- | --- |
 | Masters M1–M4, M6 against their own ledgers | EXACT, every compared slot bit-exact |
@@ -111,8 +116,8 @@ verdict is the same (`reports/reproduction/verify_M4_dev15.json`). Use dev15 or 
 ## How to verify
 
 ```
-python3 -m venv venv && venv/bin/pip install https://github.com/RealBrother-AGILAB/aibom-n/releases/download/v0.2.0.dev23/aibom_n-0.2.0.dev23-py3-none-any.whl
-#   or from a clone of the code repository: venv/bin/pip install ./aibom-n   (0.2.0.dev17 or later, dev23 on Windows)
+python3 -m venv venv && venv/bin/pip install https://github.com/RealBrother-AGILAB/aibom-n/releases/download/v0.2.0.dev30/aibom_n-0.2.0.dev30-py3-none-any.whl
+#   or from a clone of the code repository: venv/bin/pip install ./aibom-n   (0.2.0.dev30 or later)
 huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct --revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 --local-dir models/M1
 venv/bin/aibom-n verify models/M1 ledgers/M1.aibom --pubkey 24b60f0b9bb4d496dc3ca798cbb20fa2ad6c61b186cb02d3fe3835b088fbed81
 venv/bin/aibom-n log-verify ledgers/M1.aibom --log-pubkey f208e053f820c69fc469bb0b9466b6946b099a3580ba7eeaf80a6d7ec9895e99 --log log --rotation keys/key_rotation_20261218.json

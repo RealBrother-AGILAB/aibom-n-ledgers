@@ -11,8 +11,8 @@
 
 ```
 python3 -m venv venv
-venv/bin/pip install https://github.com/RealBrother-AGILAB/aibom-n/releases/download/v0.2.0.dev23/aibom_n-0.2.0.dev23-py3-none-any.whl
-# 또는 코드 저장소를 받은 경우: venv/bin/pip install ./aibom-n   (공개본 0.2.0.dev17 이상, Windows는 dev23 이상)
+venv/bin/pip install https://github.com/RealBrother-AGILAB/aibom-n/releases/download/v0.2.0.dev30/aibom_n-0.2.0.dev30-py3-none-any.whl
+# 또는 코드 저장소를 받은 경우: venv/bin/pip install ./aibom-n   (공개본 0.2.0.dev30 이상)
 ```
 
 모델은 아래 커밋 그대로 받는다. 커밋이 다르면 EXACT가 나오지 않는다.
@@ -54,6 +54,10 @@ aibom-n verify models/D1 ledgers/D1.aibom --pubkey 24b60f0b9bb4d496dc3ca798cbb20
 
 기대 결과: 마스터 대비 `verdict REQUANTIZED`, `0 mismatched`. 자기 원장 대비 `verdict EXACT`.
 GGUF는 모델 폴더 대신 `.gguf` 파일 경로를 준다.
+
+> 마스터 대비 기대 결과는 0.2.0.dev30보다 이전 판으로 얻은 것이고, dev30으로 다시 돌리지 않았다. dev30부터 `verify`는
+> 다른 정밀도로 저장된 사본의 각 슬롯을 같은 층·같은 종류의 다른 슬롯과도 비교한다
+> ([릴리스 설명](https://github.com/RealBrother-AGILAB/aibom-n/releases/tag/v0.2.0.dev30)). 자기 원장 대비 검증은 이 비교와 관계없다.
 
 D1(AWQ)과 D4(GGUF)는 마스터 대비 결과에 두 줄이 더 나온다.
 
