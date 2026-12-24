@@ -142,7 +142,8 @@ Commits for all 11 models are in `REPRODUCE_ko.md` and in each ledger's manifest
 `reports/cyclonedx/` holds a CycloneDX export of every ledger, in 1.6 (`<ID>.cdx.json`) and 1.7 (`<ID>.cdx-1.7.json`).
 Both pass the official JSON schemas. They were written by aibom-n 0.2.0.dev23 (`aibom-n export <ledger> --spec-version 1.7
 --base-url <published folder>`). For M4, the link to `ledger.parquet` was changed to point to the release asset.
-Property names use the `aibom-n` namespace of the CycloneDX property taxonomy (`docs/taxonomy/aibom-n.md` in aibom-n).
+Property names use the `aibom-n` namespace, defined in `docs/taxonomy/aibom-n.md` in aibom-n. Its registration in the
+CycloneDX property taxonomy is proposed in [CycloneDX/cyclonedx-property-taxonomy#233](https://github.com/CycloneDX/cyclonedx-property-taxonomy/pull/233).
 
 ## Licence and citation
 
